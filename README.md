@@ -33,7 +33,7 @@ came from (`ireneyu1130` personal, or `u114577002` KMU).
 | Course | notebooks | scratch |
 |---|---|---|
 | `TAICA_Natural_Language_Processing/` | 27 | 5 |
-| `TAICA_DataMining/` | 8 | 1 |
+| `TAICA_DataMining/` | 9 | 1 |
 | `KMU_AI_Applications/` | 9 | — |
 
 The folders below are the intended structure for non-notebook material and are still
@@ -53,6 +53,6 @@ but **the originals are still live in Drive/Colab and should be revoked**:
 
 - `TAICA_Natural_Language_Processing/notebooks/` — a Hugging Face token in the three
   `NLP_HW4`/`hw4_complete` notebooks ([revoke](https://huggingface.co/settings/tokens))
-- `TAICA_DataMining/notebooks/DM2025-Lab2-Master-Phase_2_Bonus__1.ipynb` — a Gemini API
-  key assigned straight to `os.environ["GOOGLE_API_KEY"]`, overriding the `load_dotenv()`
-  the notebook already does ([revoke](https://aistudio.google.com/apikey))
+- `TAICA_DataMining/notebooks/lab2-emotion/DM2025-Lab2-Master-Phase_2_Bonus__1.ipynb` —
+  a Gemini API key assigned straight to `os.environ["GOOGLE_API_KEY"]`, overriding the
+  `load_dotenv()` the notebook already does ([revoke](https://aistudio.google.com/apikey))
