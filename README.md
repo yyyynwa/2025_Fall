@@ -32,8 +32,8 @@ came from (`ireneyu1130` personal, or `u114577002` KMU).
 
 | Course | notebooks | scratch |
 |---|---|---|
-| `TAICA_Natural_Language_Processing/` | 27 | 5 |
-| `TAICA_DataMining/` | 9 | 1 |
+| `TAICA_Natural_Language_Processing/` | 28 | 5 |
+| `TAICA_DataMining/` | 11 | 1 |
 | `KMU_AI_Applications/` | 9 | — |
 
 The folders below are the intended structure for non-notebook material and are still

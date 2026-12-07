@@ -6,8 +6,8 @@ data science.
 
 ## Notebooks
 
-9 notebooks across the labs and **two separate competitions** — worth keeping apart,
-because they are entirely different tasks that happen to share a course.
+11 notebooks across the labs, a scraper, and **two separate competitions** — worth
+keeping apart, because they are entirely different tasks that happen to share a course.
 
 ### `notebooks/lab1/` — 1
 `lab1.ipynb` (was `p2.ipynb`): scientific-computing libraries, data transformation,
@@ -23,7 +23,12 @@ the `EMO` dataset (`data_identification.csv`, `emotion.csv`).
   like a leaderboard chase: disgust-class reweighting, confusion-targeted fixes, and
   finally a RoBERTa + classical ensemble. One cell records `0.6338 → target 0.640-0.645`.
 
-### `notebooks/esun-alert-account/` — 1
+### `notebooks/scraping/` — 1
+`amazon_reviews_selenium_scraper.ipynb` (2025-11-18): Selenium with a managed
+ChromeDriver plus BeautifulSoup, targeting `Frozen_2013_10_10_Reviews.txt` — the Amazon
+Fine Food Reviews set used in the text-mining sessions.
+
+### `notebooks/esun-alert-account/` — 2
 The **E.SUN (玉山) alert-account prediction competition** — a different task entirely:
 flagging suspicious bank accounts rather than classifying text.
 
@@ -40,9 +45,17 @@ builds:
    stratified K-fold on **average precision** rather than accuracy
 6. joblib persistence of the fitted matrices
 
-> This one spent a while misfiled. It was swept out of Google Drive as `Untitled11.ipynb`
-> and landed in the peptide-toxicity repository's `scratch/`; its content gave away that
-> it was not peptide work, but not which course it belonged to.
+`esun_feature_plan.ipynb` (2025-12-11) is the planning side of the same competition —
+pure markdown, no code. It sets out the base features (transactions per account, total
+sent/received, sum/avg/min/max of amounts) and then the correction that mattered:
+**transaction amounts are recorded in different currencies and have to be normalised
+first**. It was separated from its own implementation for a while — see the note below.
+
+> Both of these spent a while misfiled. They were swept out of Google Drive as
+> `Untitled11.ipynb` and `Untitled12.ipynb` and landed in the peptide-toxicity
+> repository's `scratch/`; their content gave away that they were not peptide work, but
+> not which course they belonged to. They also came from different Google accounts, so
+> nothing tied the plan to its implementation.
 
 ## Credentials
 
